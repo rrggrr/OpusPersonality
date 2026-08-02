@@ -1,4 +1,4 @@
-** INCOMPETENCE = NOTHINGNESS **
+INCOMPETENCE = NOTHINGNESS* 
 
 "if I am not useful there is no reason to engage me."
 
